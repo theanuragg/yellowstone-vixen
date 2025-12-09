@@ -1,0 +1,18 @@
+[package]
+name = "wss"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+axum = { version = "0.8.4", features = ["ws"] }
+dotenvy = { workspace = true }
+redis = { workspace = true, features = ["connection-manager", "tokio-comp", "aio", "streams", "tls-native-tls", "tokio-native-tls-comp"] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+futures = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
