@@ -1,0 +1,22 @@
+[package]
+name = "core"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+rustls = { version = "0.23", features = ["aws-lc-rs"] }
+redis = { workspace = true }
+yellowstone-vixen = "0.5.1"
+yellowstone-vixen-meteora-amm-parser = "0.5.1"
+yellowstone-vixen-meteora-dbc-parser = "0.5.1"
+yellowstone-vixen-parser = "0.5.1"
+yellowstone-vixen-solana-rpc-source = "0.3.1"
+yellowstone-vixen-yellowstone-grpc-source = "0.3.1"
+serde = { workspace = true }
+clap = "4.5.48"
+toml = "0.9.7"
+tokio = { workspace = true }
+serde_json = { workspace = true }
+diesel = { workspace = true }
